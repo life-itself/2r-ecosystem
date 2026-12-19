@@ -2,6 +2,10 @@
 title: Changelog
 ---
 
+# 2026-12-19 - New address: ecosystem.seedsofrenaissance.org
+
+The ecosystem mapping now lives at [ecosystem.seedsofrenaissance.org](https://ecosystem.seedsofrenaissance.org/), alongside the rest of Seeds of Renaissance. Old links to ecosystem.secondrenaissance.net (and secondrenaissance.net/ecosystem/) redirect to the same page at the new address.
+
 # 2026-06-15 - ORA Polycrisis Directory
 
 **TL;DR:** The ORA polycrisis mapping is now live with a landing page at [/ora/](https://ecosystem.secondrenaissance.net/ora/) and a browsable directory at [/ora/directory/](https://ecosystem.secondrenaissance.net/ora/directory/), covering 46 organisations (27 with detailed research, 19 stubs) plus a raw data download. ORA is added to the main nav and the homepage collections.
