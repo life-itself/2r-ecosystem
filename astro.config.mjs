@@ -3,6 +3,6 @@ import react from '@astrojs/react';
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://ecosystem.secondrenaissance.net',
+  site: 'https://ecosystem.seedsofrenaissance.org',
   integrations: [react(), mdx()],
 });

@@ -28,4 +28,4 @@ Deploy with Cloudflare Pages:
 
 - Build command: `npm run build`
 - Build output directory: `dist`
-- Production domain: `ecosystem.secondrenaissance.net`
+- Production domain: `ecosystem.seedsofrenaissance.org` (moved 19 Dec 2026; `ecosystem.secondrenaissance.net` 301-redirects here via a Cloudflare rule on the secondrenaissance.net zone)
